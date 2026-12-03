@@ -1,0 +1,13 @@
+{
+  "name": "chaoxing-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "学习通（超星）作业与任务 MCP 服务",
+  "bin": { "chaoxing-mcp": "src/server.mjs" },
+  "scripts": { "start": "node src/server.mjs" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.20.0",
+    "zod": "^3.23.8"
+  }
+}

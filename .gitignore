@@ -1,0 +1,10 @@
+node_modules/
+cookies.json
+cookies*.json
+*.bak
+qr-*.png
+qr-session.json
+.env
+*.log
+.DS_Store
+Thumbs.db
